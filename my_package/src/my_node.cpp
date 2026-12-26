@@ -8,7 +8,7 @@ int main(int argc, char ** argv)
   auto node = std::make_shared<rclcpp::Node>("my_node");
 
   printf("hello world my_package packag\n");
-  fflush(stdout);  // 避免终端缓冲，让这行字立刻打印出来
+  fflush(stdout);  
 
   rclcpp::spin(node);
   rclcpp::shutdown();
